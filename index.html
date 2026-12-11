@@ -1,0 +1,169 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>小学生向け学習ゲーム｜学びの工房（無料体験版あり）</title>
+<meta name="description" content="小学生向けの英語・算数学習ゲーム6本。ブラウザで無料体験版が遊べます。小学2年生の算数・九九、3・4年生のアルファベット、5・6年生の英語RPGなど。">
+<style>
+  * { box-sizing: border-box; margin: 0; padding: 0; }
+  body {
+    font-family: "Hiragino Maru Gothic ProN", "Hiragino Sans", "Noto Sans JP", sans-serif;
+    background: #fff8ec;
+    color: #3d2c1e;
+    line-height: 1.7;
+  }
+  header {
+    background: linear-gradient(135deg, #ffb347, #ff8c42);
+    color: #fff;
+    text-align: center;
+    padding: 2.4rem 1rem 2rem;
+  }
+  header h1 { font-size: clamp(1.5rem, 5vw, 2.2rem); letter-spacing: .04em; }
+  header p { margin-top: .6rem; font-size: clamp(.95rem, 3.5vw, 1.05rem); }
+  main { max-width: 1020px; margin: 0 auto; padding: 1.6rem 1rem 2.5rem; }
+  .intro { text-align: center; margin-bottom: 1.8rem; font-size: 1rem; }
+  .intro strong { color: #d96a1e; }
+  .cards {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+    gap: 1.4rem;
+  }
+  .card {
+    background: #fff;
+    border-radius: 16px;
+    overflow: hidden;
+    box-shadow: 0 3px 12px rgba(120, 70, 20, .14);
+    display: flex;
+    flex-direction: column;
+  }
+  .card .thumb { aspect-ratio: 16 / 9; background: #ffe3c2; }
+  .card .thumb img { width: 100%; height: 100%; object-fit: cover; display: block; }
+  .card .thumb.noimg {
+    display: flex; align-items: center; justify-content: center;
+    background: linear-gradient(135deg, #ffd9a0, #ffb26b);
+    color: #7a4416; font-size: 1.6rem; font-weight: bold; letter-spacing: .1em;
+  }
+  .card .body { padding: 1rem 1.1rem 1.2rem; display: flex; flex-direction: column; flex: 1; }
+  .badge {
+    display: inline-block; align-self: flex-start;
+    background: #fff0dd; color: #c45e10;
+    border: 1px solid #ffc98f; border-radius: 999px;
+    font-size: .8rem; font-weight: bold;
+    padding: .12rem .7rem; margin-bottom: .5rem;
+  }
+  .card h2 { font-size: 1.2rem; margin-bottom: .35rem; }
+  .card .desc { font-size: .95rem; color: #5b4632; flex: 1; }
+  .btns { display: flex; gap: .6rem; margin-top: 1rem; }
+  .btns a {
+    flex: 1; text-align: center; text-decoration: none;
+    font-weight: bold; font-size: .95rem;
+    padding: .65rem .4rem; border-radius: 10px;
+  }
+  .btn-trial { background: #ff8c42; color: #fff; }
+  .btn-trial:hover { background: #f07a2c; }
+  .btn-full { background: #fff; color: #c45e10; border: 2px solid #ffab6b; }
+  .btn-full:hover { background: #fff3e6; }
+  footer {
+    text-align: center; padding: 1.6rem 1rem 2.2rem;
+    color: #8a6f52; font-size: .9rem;
+  }
+</style>
+</head>
+<body>
+<header>
+  <h1>小学生向け学習ゲーム｜学びの工房</h1>
+  <p>英語と算数を、ゲームでたのしく。無料体験版はブラウザですぐ遊べます。</p>
+</header>
+<main>
+  <p class="intro">
+    「学びの工房」は、小学校教師の経験者が作った学習ゲームのお店です。<br>
+    まずは<strong>無料体験版</strong>で遊んでみてください。気に入ったら製品版へどうぞ。
+  </p>
+  <div class="cards">
+
+    <section class="card">
+      <div class="thumb"><img src="images/sansu.jpg" alt="あんずと算数の冒険 〜2年編〜"></div>
+      <div class="body">
+        <span class="badge">小学2年生・算数</span>
+        <h2>あんずと算数の冒険 〜2年編〜</h2>
+        <p class="desc">算数RPG。かけ算・3けたの計算・文章題を、冒険しながら身につけます。</p>
+        <div class="btns">
+          <a class="btn-trial" href="https://anz-ms.github.io/anzu-to-sansu-no-boken-trial/">無料体験版で遊ぶ</a>
+          <a class="btn-full" href="https://mizs.booth.pm/items/9347514">製品版はこちら</a>
+        </div>
+      </div>
+    </section>
+
+    <section class="card">
+      <div class="thumb noimg">九九ねこ</div>
+      <div class="body">
+        <span class="badge">小学2年生・算数</span>
+        <h2>九九ねこ</h2>
+        <p class="desc">かけ算の九九を、ねこと一緒にくり返し練習。段ごとに進められます。</p>
+        <div class="btns">
+          <a class="btn-trial" href="https://anz-ms.github.io/kuku-neko-trial/">無料体験版で遊ぶ</a>
+          <a class="btn-full" href="https://mizs.booth.pm/items/9153641">製品版はこちら</a>
+        </div>
+      </div>
+    </section>
+
+    <section class="card">
+      <div class="thumb"><img src="images/alphabet.jpg" alt="アルファベットクエスト"></div>
+      <div class="body">
+        <span class="badge">小学3・4年生・英語</span>
+        <h2>アルファベットクエスト</h2>
+        <p class="desc">アルファベットの大文字・小文字を、カードや釣りなどの冒険で覚えます。</p>
+        <div class="btns">
+          <a class="btn-trial" href="https://anz-ms.github.io/alphabet-quest-trial/">無料体験版で遊ぶ</a>
+          <a class="btn-full" href="https://mizs.booth.pm/items/9332403">製品版はこちら</a>
+        </div>
+      </div>
+    </section>
+
+    <section class="card">
+      <div class="thumb"><img src="images/eigo.jpg" alt="英語クエスト"></div>
+      <div class="body">
+        <span class="badge">小学生・英語</span>
+        <h2>英語クエスト</h2>
+        <p class="desc">英単語900語以上をクイズで復習。5・6年生で学ぶ表現もバッチリ身につきます。</p>
+        <div class="btns">
+          <a class="btn-trial" href="https://anz-ms.github.io/eigo-quest-trial/">無料体験版で遊ぶ</a>
+          <a class="btn-full" href="https://mizs.booth.pm/items/9332383">製品版はこちら</a>
+        </div>
+      </div>
+    </section>
+
+    <section class="card">
+      <div class="thumb"><img src="images/madosho.jpg" alt="あんずと魔導書"></div>
+      <div class="body">
+        <span class="badge">小学5年生・英語</span>
+        <h2>あんずと魔導書</h2>
+        <p class="desc">英語RPG。5年生で学ぶ英語表現を、物語を進めながら使って覚えます。</p>
+        <div class="btns">
+          <a class="btn-trial" href="https://anz-ms.github.io/anzu-to-madosho-trial/">無料体験版で遊ぶ</a>
+          <a class="btn-full" href="https://mizs.booth.pm/items/9332251">製品版はこちら</a>
+        </div>
+      </div>
+    </section>
+
+    <section class="card">
+      <div class="thumb"><img src="images/madosho2.jpg" alt="あんずと魔導書2"></div>
+      <div class="body">
+        <span class="badge">小学6年生・英語</span>
+        <h2>あんずと魔導書2</h2>
+        <p class="desc">英語RPGの続編。6年生で学ぶ英語表現を、港町の冒険で身につけます。</p>
+        <div class="btns">
+          <a class="btn-trial" href="https://anz-ms.github.io/anzu-to-madosho-2-trial/">無料体験版で遊ぶ</a>
+          <a class="btn-full" href="https://mizs.booth.pm/items/9332350">製品版はこちら</a>
+        </div>
+      </div>
+    </section>
+
+  </div>
+</main>
+<footer>
+  <p>学びの工房 ― 小学校教師の経験者が作る学習ゲーム</p>
+</footer>
+</body>
+</html>
